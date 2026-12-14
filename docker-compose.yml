@@ -10,7 +10,9 @@ services:
       - php
 
   php:
-    build: ./docker/php
+    build:
+      context: ./docker/php
+      dockerfile: Dockerfile.php83
     volumes:
       - ./src:/var/www
 
@@ -29,4 +31,3 @@ services:
 
 volumes:
   db-data:
-
