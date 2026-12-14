@@ -8,12 +8,14 @@
 Laravelを用いたCRUD機能の実装およびリレーション設計の理解を目的として開発しました。
 
 ---
+
 # 🛠 技術スタック
 
-- Laravel 8.83.29
-- PHP 8.1.34
+- Laravel 12.77.0
+- PHP 8.3.37
 - MySQL 8.0
 - Docker
+- Nginx
 - Blade
 
 ---
@@ -22,7 +24,7 @@ Laravelを用いたCRUD機能の実装およびリレーション設計の理解
 
 - macOS
 - Docker Desktop
-- docker-compose
+- Docker-compose
 - Nginx
 
 ## 🛠 環境構築手順
@@ -32,9 +34,10 @@ cd mogitate
 docker compose up -d
 docker compose exec php php artisan migrate
 docker compose exec php php artisan storage:link
----
-ブラウザで http://localhost:8081 にアクセスしてください。
 
+---
+
+ブラウザで http://localhost:8081 にアクセスしてください。
 
 # 🎯 技術選定理由
 
@@ -181,4 +184,3 @@ public function products()
 - 中間テーブルの理解
 - Eloquentによるリレーション操作
 - Docker環境構築
-
